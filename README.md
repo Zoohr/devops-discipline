@@ -7,5 +7,3 @@
  * [CI/CD](4_ci_cd/ci_cd-read.md)
  * [Ansible](5_ansible/ansible-read.md)
  * [Kubernetes](6_kubernetes/kubernetes-read.md)
-
-
