@@ -350,8 +350,11 @@ Reflog хранит историю перемещений HEAD и ветвей (
 
 ```bash
 git reflog                          # список последних перемещений HEAD с описаниями действий
+
 git reflog show <ветка>             # история указателя конкретной ветки
+
 git checkout <хэш-из-reflog>        # вернуться к состоянию из истории
+
 git reset --hard <хэш-из-reflog>    # восстановить ветку на это состояние
 ```
 
@@ -566,9 +569,11 @@ git filter-repo --path <путь> --refs <ветка>
 **Типичный рабочий процесс:**
 
 ```bash
-git fetch origin        # посмотреть, что изменилось
-git log HEAD..origin/main --oneline   # сравнить
-git merge origin/main   # или git rebase origin/main
+git fetch origin                        # посмотреть, что изменилось
+
+git log HEAD..origin/main --oneline     # сравнить
+
+git merge origin/main                   # или git rebase origin/main
 ```
 
 ***
